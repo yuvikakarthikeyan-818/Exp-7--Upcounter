@@ -90,8 +90,7 @@ endmodule
 
 ## Operation / Truth Table
 
-State transition (en = 1, rst = 0 unless noted)
-<img width="612" height="315" alt="image" src="https://github.com/user-attachments/assets/b1338c9b-3728-4963-b0f3-2c89616e969c" />
+<img width="545" height="342" alt="image" src="https://github.com/user-attachments/assets/5242a38c-5901-45b2-a5ee-64eb887899ff" />
 
 
 ## Simulation Procedure
